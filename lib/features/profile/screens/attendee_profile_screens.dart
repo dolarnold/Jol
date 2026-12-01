@@ -1130,25 +1130,36 @@ Future<void> _showLegalSheet(BuildContext context) async {
     child: Column(
       children: [
         for (final item in [
-          'Terms of service',
+          'Terms of Use',
+          'Ticket and refund policy',
           'Privacy policy',
-          'Cookie notice',
-          'Ticket and refund terms',
           'Community guidelines',
+          'Host terms',
+          'Event staff terms',
+          'Cookie notice',
+          'PAIA manual',
+          'Legal disclosure',
           'Open-source licences',
         ])
           JolListRow(
             title: item,
             trailing: const Icon(Icons.open_in_new),
             onTap: () async {
+              if (item == 'Open-source licences') {
+                Navigator.pop(context);
+                showLicensePage(context: context, applicationName: 'JOL');
+                return;
+              }
               final url = switch (item) {
-                'Terms of service' => 'https://www.jol.app/terms',
+                'Terms of Use' => '$siteUrl/terms',
+                'Ticket and refund policy' => '$siteUrl/refund-policy',
                 'Privacy policy' => '$siteUrl/privacy',
+                'Community guidelines' => '$siteUrl/community-guidelines',
+                'Host terms' => '$siteUrl/host-terms',
+                'Event staff terms' => '$siteUrl/staff-terms',
                 'Cookie notice' => '$siteUrl/cookies',
-                'Ticket and refund terms' => 'https://www.jol.app/tickets',
-                'Community guidelines' =>
-                  'https://www.jol.app/community-guidelines',
-                _ => 'https://www.jol.app/licenses',
+                'PAIA manual' => '$siteUrl/paia',
+                _ => '$siteUrl/legal',
               };
               Navigator.pop(context);
               final uri = Uri.parse(url);

@@ -291,4 +291,5 @@ const mockCategoryColors = <String, List<int>>{
   'nightlife': [0xFF8B1220, 0xFFE8792E, 0xFFF2C063],
   'fitness': [0xFF6D45D9, 0xFF94A898, 0xFF7A56E6],
   'networking': [0xFFE2464E, 0xFFE8948F, 0xFFDE86CC],
+  
 };

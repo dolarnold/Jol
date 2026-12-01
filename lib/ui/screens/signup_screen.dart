@@ -276,8 +276,8 @@ class _SignUpFooter extends StatelessWidget {
           Align(
             alignment: Alignment.centerLeft,
             child: Text(
-              'By creating an account, you accept JOL’s privacy notice '
-              '(Profile → Legal).',
+              'By creating an account, you accept JOL’s Terms of Use and '
+              'privacy notice (jolnow.co.za/terms, Profile → Legal).',
               style: Theme.of(context).textTheme.bodyMedium
                   ?.copyWith(color: tokens.muted, fontSize: 13),
             ),

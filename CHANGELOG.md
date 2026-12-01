@@ -9,6 +9,9 @@ What changed in the JOL app, newest first. The version is `version:` in
 
 ## [Unreleased]
 
+### Changed
+- Profile → Legal opens the Terms of Use, Ticket and Refund Policy, Privacy Policy, Community Guidelines, Host Terms, Event Staff Terms, cookie notice, PAIA Manual and legal disclosure on jolnow.co.za; open-source licences show in the app. Sign-up mentions the Terms of Use.
+
 ## [1.3.0] - 2026-11-26
 
 ### Added (wallet)
